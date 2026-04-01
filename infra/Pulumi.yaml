@@ -1,0 +1,10 @@
+name: claude-code-gui
+description: Infrastructure for Claude Code GUI PWA
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-typescript
